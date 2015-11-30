@@ -1,0 +1,1 @@
+Welcome to the kirbycms-redirects wiki!
